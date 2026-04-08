@@ -25,8 +25,6 @@ Dữ liệu di chuyển qua các giai đoạn:
 2.  **Silver (Cleaned):** Làm sạch dữ liệu, xử lý định dạng thời gian và xác thực schema bằng Pandera.
 3.  **Gold (Analytics):** Sử dụng LLM (Llama 3.3 70B) để trích xuất thông tin quan trọng và tạo báo cáo.
 
-
-
 ---
 
 ## Tech Stack
@@ -51,7 +49,7 @@ Dữ liệu di chuyển qua các giai đoạn:
 ### 2. Cài đặt
 ```bash
 # Clone dự án
-git clone [https://github.com/your_username/AI-Market-Intelligence-Pipeline.git](https://github.com/your_username/AI-Market-Intelligence-Pipeline.git)
+git clone https://github.com/AnhDc2004/AI-Market-Intelligence-Pipeline.git
 cd AI-Market-Intelligence-Pipeline
 
 # Tạo file cấu hình API Key
