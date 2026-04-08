@@ -1,0 +1,23 @@
+# Bỏ qua môi trường ảo (CỰC KỲ QUAN TRỌNG)
+venv/
+.venv/
+env/
+
+# Bỏ qua dữ liệu (Vì chúng ta đã dùng Volume -v để mount dữ liệu bên ngoài)
+data/
+*.parquet
+*.csv
+
+# Bỏ qua các file rác của Python và hệ thống
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.DS_Store
+
+# Bỏ qua lịch sử Git và cấu hình local
+.git/
+.gitignore
+.vscode/
+.env

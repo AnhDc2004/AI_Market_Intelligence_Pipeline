@@ -1,0 +1,6 @@
+.env
+*.env
+groq_api_key.env
+venv/
+__pycache__/
+data/
