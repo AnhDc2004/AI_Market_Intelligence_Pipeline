@@ -1,4 +1,4 @@
-# AI Market Intelligence Pipeline
+# Tech News AI Summarizer
 
 [![Python](https://img.shields.io/badge/Python-3.10-blue.svg)](https://www.python.org/)
 [![Docker](https://img.shields.io/badge/Docker-Optimized-blue.svg)](https://www.docker.com/)
